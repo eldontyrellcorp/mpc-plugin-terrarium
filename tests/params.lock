@@ -1,0 +1,39 @@
+# index, name: Terrarium's parameters (tests/check_params.py)
+0	Activity
+1	Shape
+2	Filter
+3	Mix
+4	Time
+5	Repeats
+6	Space
+7	Loop Level
+8	Mod Freq
+9	Mod Depth
+10	Resonance
+11	Effect Volume
+12	Reverb Time
+13	Fade Time
+14	Loop Speed
+15	Time Mode
+16	Effect
+17	Variation
+18	Fwd/Rev
+19	Hold
+20	Bypass
+21	Looper
+22	Loop Reverse
+23	Pre-FX
+24	Looper Only
+25	Burst
+26	Quantize
+27	Tap/Rec
+28	Hold/Stop
+29	Rec/Play/Dub
+30	Stop
+31	Undo
+32	Erase
+33	Selector
+34	Bypass Style
+35	Loop Shape
+36	Loop Order
+37	Loop State

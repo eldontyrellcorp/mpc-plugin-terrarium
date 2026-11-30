@@ -1,0 +1,17 @@
+{
+  "name": "Terrarium",
+  "manufacturer": "Stephane Schmitz",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "SkTM",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/terrarium-arm32.so",
+  "file64": "VST/terrarium-arm64.so",
+  "description": "Terrarium: a granular micro-loop effect pedal. Eleven effects in four families (micro loop, granules, glitch, multidelay), four variations each: cascading micro loops, grain clouds, drones, strums, glitches, arpeggios and multi-tap delays on the MPC's tempo. Activity, repeats, shape, a resonant filter, pitch modulation, four reverbs, a hold sampler and a 60 second phrase looper with overdubs.",
+  "author": "Stephane Schmitz",
+  "url": "https://github.com/eldontyrellcorp/mpc-plugin-terrarium",
+  "license": "GPL-3.0-only"
+}
